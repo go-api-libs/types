@@ -1,4 +1,3 @@
-- **Standardized Types**: Tailored for API data interchange
-- **Validation**: Built-in validation rules to ensure data integrity before processing or transmission.
-- **JSON Marshalling/Unmarshalling**: Custom JSON handling for each type to handle special cases (e.g., ensuring email addresses are formatted correctly).
-- **Used Across go-api-libs**: These types are employed by all API libraries within the [go-api-libs](https://github.com/go-api-libs/) organization for consistency.
+- **Checked as it is read**: an answer with an invalid email address is an error, not a surprise later on.
+- **An empty string is no email**, and is left empty.
+- **The same type in every library**, so that a value from one fits another.

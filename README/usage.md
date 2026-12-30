@@ -4,11 +4,6 @@ To install the library, use the following command:
 go get github.com/go-api-libs/types
 ```
 
-
-When using any of the API libraries from the [go-api-libs](https://github.com/go-api-libs/) organization, you can trust that types in successful API responses are valid.
-
-Beyond that, here's how you can use some types from this library:
-
 ```go
 package main
 
