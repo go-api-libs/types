@@ -1,3 +1,4 @@
-![Code Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
-
-This library offers a collection of commonly used data types in API contexts, ensuring correct marshalling, unmarshalling, and validation. By standardizing these types across all our API libraries, we aim to reduce redundancy, increase consistency, and enhance type safety.
+---
+tagline: Types that API libraries share
+---
+Data types for Go libraries that talk to APIs, each of which checks what it reads from JSON. For now there is one: `Email`. The libraries of [go-api-libs](https://github.com/go-api-libs/) use it, so an email address in an answer they return has been checked.
